@@ -1,0 +1,12 @@
+[project]
+name = "robotique"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "neopixel>=0.0.1",
+    "pynput>=1.7",
+    "pyserial>=3.5",
+    "uflash>=2.0.0",
+]
